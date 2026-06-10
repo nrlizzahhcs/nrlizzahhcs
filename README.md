@@ -1,4 +1,8 @@
 ## Hi there 👋
+git clone https://github.com/studio/noir.git
+cd noir
+npm install && npm run build
+
 
 <!--
 **nrlizzahhcs/nrlizzahhcs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
