@@ -1,7 +1,4 @@
 ## Hi there 👋
-git clone https://github.com/studio/noir.git
-cd noir
-npm install && npm run build
 
 
 <!--
